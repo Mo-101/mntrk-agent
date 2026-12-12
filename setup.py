@@ -20,10 +20,10 @@ REQUIRES = [
 setup(
     name=NAME,
     version=VERSION,
-    description="MNTRK by MoStar Industries AI Agent API",
+    description="MNTRK by MoStar Intelligent Systems AI Agent API",
     author_email="akanimo@57vflx.onmicrosoft.com",
     url="",
-    keywords=["Swagger", "MNTRK by MoStar Industries AI Agent API"],
+    keywords=["Swagger", "MNTRK by MoStar Intelligent Systems AI Agent API"],
     install_requires=REQUIRES,
     packages=find_packages(),
     package_data={'': ['swagger/swagger.yaml']},
